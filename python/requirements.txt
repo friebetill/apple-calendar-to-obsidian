@@ -1,0 +1,5 @@
+# Apple Calendar to Obsidian - Python Dependencies
+
+# Required: EventKit access via pyobjc
+pyobjc-framework-EventKit>=10.0
+
